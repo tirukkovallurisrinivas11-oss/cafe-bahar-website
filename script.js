@@ -1,228 +1,582 @@
-const MENU_DATA = {
-  biryani: [
-    {
-      name: "Hyderabadi Chicken Dum Biryani",
-      desc: "Long-grain saffron basmati steamed over tender spiced chicken, served with raita & mirchi ka salan.",
-      price: 240,
-      veg: false,
-      badge: "Bestseller",
-    },
-    {
-      name: "Café Bahar Mutton Dum Biryani",
-      desc: "Slow-braised succulent mutton layered with caramelized onions, fresh mint, and house garam masala.",
-      price: 320,
-      veg: false,
-      badge: "Signature",
-    },
-    {
-      name: "Special Boneless Chicken 65 Biryani",
-      desc: "Fragrant biryani rice crowned with crisp spiced boneless chicken pieces and curry-leaf tadka.",
-      price: 290,
-      veg: false,
-      badge: "Guest Favourite",
-    },
-    {
-      name: "Zafrani Veg & Paneer Dum Biryani",
-      desc: "Garden vegetables and golden paneer cubes infused with saffron, rose water, and whole spices.",
-      price: 210,
-      veg: true,
-      badge: "Pure Veg",
-    },
-    {
-      name: "Egg Roast Dum Biryani",
-      desc: "Aromatic Hyderabadi dum rice paired with masala-seared farm eggs and crisp birista.",
-      price: 200,
-      veg: false,
-    },
-    {
-      name: "Nizami Family Pack Biryani",
-      desc: "Generous platter crafted for sharing across the family table with double salan and raita.",
-      price: 390,
-      veg: false,
-      badge: "Family Share",
-    },
-  ],
-  tea: [
-    {
-      name: "Traditional Hyderabadi Irani Chai",
-      desc: "Rich, slow-simmered milk tea with brisk Assam decoction and gentle cardamom aroma.",
-      price: 30,
-      veg: true,
-      badge: "Signature Tea",
-    },
-    {
-      name: "Zafrani Badam Masala Chai",
-      desc: "Traditional tea finished with crushed almonds and saffron strands, brewed fresh from 10 AM.",
-      price: 45,
-      veg: true,
-    },
-    {
-      name: "Osmania Biscuits (Plate of 4)",
-      desc: "Classic sweet-and-salted melt-in-the-mouth Hyderabad bakery biscuits baked for chai dipping.",
-      price: 40,
-      veg: true,
-      badge: "Classic Pairing",
-    },
-    {
-      name: "Warm Bun Maska & Irani Chai",
-      desc: "Soft toasted sweet bun generously layered with whipped butter alongside a hot glass of chai.",
-      price: 75,
-      veg: true,
-    },
-    {
-      name: "Café Bahar Morning Tiffins Platter",
-      desc: "Crisp dosa, steamed idli, medu vada, coconut chutney, and piping hot sambar served fresh.",
-      price: 120,
-      veg: true,
-      badge: "From 10 AM",
-    },
-    {
-      name: "Chicken Keema Lukhmi & Tea",
-      desc: "Flaky square Hyderabadi savoury pastries filled with spiced minced meat, paired with tea.",
-      price: 140,
-      veg: false,
-    },
-  ],
-  starters: [
-    {
-      name: "Hyderabadi Chicken 65",
-      desc: "Crisp fried chicken tossed in yogurt, ginger-garlic, red chilli, and crackling curry leaves.",
-      price: 230,
-      veg: false,
-      badge: "Crowd Pleaser",
-    },
-    {
-      name: "Tandoori Chicken (Half)",
-      desc: "Char-grilled chicken marinated overnight in hung curd, Kashmiri chilli, and roasted cumin.",
-      price: 260,
-      veg: false,
-    },
-    {
-      name: "Apollo Fish Fry",
-      desc: "Boneless river fish bites tossed in Hyderabad's iconic tangy garlic-chilli masala.",
-      price: 280,
-      veg: false,
-    },
-    {
-      name: "Paneer Tikka Shashlik",
-      desc: "Soft cottage cheese skewers char-roasted with bell peppers and mint chutney.",
-      price: 220,
-      veg: true,
-    },
-    {
-      name: "Crispy Chilli Baby Corn",
-      desc: "Indo-Chinese favourite wok-tossed with spring onions, crushed pepper, and soy glaze.",
-      price: 200,
-      veg: true,
-    },
-    {
-      name: "Mutton Seekh Kebab",
-      desc: "Hand-minced spiced mutton skewers cooked over glowing charcoal with onion rings.",
-      price: 310,
-      veg: false,
-    },
-  ],
-  curries: [
-    {
-      name: "Butter Chicken Masala",
-      desc: "Char-grilled chicken simmered in velvety tomato-fenugreek gravy with a swirl of cream.",
-      price: 260,
-      veg: false,
-      badge: "Multi-Cuisine",
-    },
-    {
-      name: "Kadai Paneer & Butter Naan",
-      desc: "Cottage cheese tossed with crushed coriander, capsicum, and rich spiced onion-tomato masala.",
-      price: 230,
-      veg: true,
-    },
-    {
-      name: "Dum Ka Murgh",
-      desc: "Nizami slow-cooked chicken curry enriched with roasted cashews, chironji, and browned onions.",
-      price: 270,
-      veg: false,
-      badge: "Hyderabadi Classic",
-    },
-    {
-      name: "Dal Tadka & Jeera Rice",
-      desc: "Comforting yellow lentils tempered with cumin, garlic, and ghee, paired with fragrant rice.",
-      price: 200,
-      veg: true,
-    },
-    {
-      name: "Schezwan Chicken Fried Rice",
-      desc: "Smoky wok-fried rice with tender chicken, crisp vegetables, and house-made Schezwan sauce.",
-      price: 220,
-      veg: false,
-    },
-    {
-      name: "Double Ka Meetha",
-      desc: "Warm Hyderabadi saffron-cardamom bread pudding topped with rabri and toasted cashews.",
-      price: 110,
-      veg: true,
-      badge: "Sweet Finish",
-    },
-  ],
-  feast: [
-    {
-      name: "All-You-Can-Eat Family Feast",
-      desc: "Unlimited multi-cuisine dining experience featuring soup, starters, dum biryani, curries, breads, and dessert.",
-      price: 380,
-      veg: false,
-      badge: "All You Can Eat",
-    },
-    {
-      name: "All-You-Can-Eat Vegetarian Spread",
-      desc: "Unlimited veg starters, zafrani biryani, paneer & dal mains, rotis, and traditional dessert.",
-      price: 310,
-      veg: true,
-      badge: "All You Can Eat",
-    },
-    {
-      name: "Biryani & Irani Chai Solo Combo",
-      desc: "Single-serve Hyderabadi Chicken Dum Biryani paired with hot Irani Chai & two Osmania biscuits.",
-      price: 280,
-      veg: false,
-      badge: "Best Value",
-    },
-    {
-      name: "Kids Family Meal (High-Chair Friendly)",
-      desc: "Mild buttered paneer/chicken rice bowl, crisp fries, and sweet custard crafted for little guests.",
-      price: 200,
-      veg: true,
-    },
-  ],
-};
+const MENU_CATEGORIES = [
+  {
+    id: "special-biryani",
+    label: "Special Biryanis",
+    kicker: "CAFÉ BAHAR SIGNATURE",
+    image: "assets/menu-biryani.jpg",
+    desc: "Our celebrated Gongura, Ulavacharu, Tangdi Kabab, and Drumstick biryanis — slow-sealed over gentle dum.",
+    items: [
+      { name: "Gongura Chicken Biryani (Large)", price: 285, veg: false, badge: "Signature" },
+      { name: "Gongura Chicken Biryani (Family Pack)", price: 525, veg: false, badge: "Family Pack" },
+      { name: "Ulavacharu Chicken Biryani (Large)", price: 295, veg: false, badge: "Signature" },
+      { name: "Ulavacharu Chicken Biryani (Family Pack)", price: 545, veg: false, badge: "Family Pack" },
+      { name: "Gongura Mutton Biryani (Large)", price: 325, veg: false, badge: "Chef Special" },
+      { name: "Gongura Mutton Biryani (Family Pack)", price: 555, veg: false, badge: "Family Pack" },
+      { name: "Ulavacharu Mutton Biryani (Large)", price: 345, veg: false, badge: "Chef Special" },
+      { name: "Ulavacharu Mutton Biryani (Family Pack)", price: 565, veg: false, badge: "Family Pack" },
+      { name: "Ulavacharu Veg Biryani (Large)", price: 245, veg: true },
+      { name: "Ulavacharu Veg Biryani (Family Pack)", price: 455, veg: true, badge: "Family Pack" },
+      { name: "Tangdi Kabab Biryani (Large 2pcs)", price: 285, veg: false },
+      { name: "Chicken Drumstick Biryani (Large 3pcs)", price: 295, veg: false },
+      { name: "Ulavacharu Spl Chicken Biryani (Large)", price: 315, veg: false, badge: "Bestseller" },
+      { name: "Gongura Spl Chicken Biryani (Large)", price: 315, veg: false, badge: "Bestseller" },
+      { name: "Ulavacharu Spl Mutton Biryani (Large)", price: 370, veg: false, badge: "Royal" },
+      { name: "Gongura Spl Mutton Biryani (Large)", price: 370, veg: false, badge: "Royal" },
+    ],
+  },
+  {
+    id: "biryani-nonveg",
+    label: "Non-Veg Biryanis",
+    kicker: "CLASSIC HYDERABADI DUM",
+    image: "assets/special-biryani.jpg",
+    desc: "Fragrant saffron basmati layered with spiced chicken, mutton, seafood, or eggs, served with raita & salan.",
+    items: [
+      { name: "Chicken Biryani Small", price: 190, veg: false },
+      { name: "Chicken Biryani", price: 260, veg: false, badge: "Bestseller" },
+      { name: "Spl Chicken Boneless Biryani", price: 280, veg: false, badge: "Popular" },
+      { name: "Fry Piece Chicken Biryani", price: 290, veg: false },
+      { name: "Special Fish Biryani", price: 330, veg: false },
+      { name: "Special Prawns Biryani", price: 320, veg: false },
+      { name: "Mutton Biryani", price: 300, veg: false, badge: "Classic" },
+      { name: "Special Mutton Biryani Boneless", price: 315, veg: false },
+      { name: "Kheema Biryani", price: 320, veg: false },
+      { name: "Special Mix Biryani (Non-Veg)", price: 330, veg: false, badge: "Chef Choice" },
+      { name: "Egg Biryani", price: 240, veg: false },
+    ],
+  },
+  {
+    id: "biryani-veg",
+    label: "Veg Biryanis & Pulav",
+    kicker: "AROMATIC VEGETARIAN RICE",
+    image: "assets/menu-biryani.jpg",
+    desc: "Fragrant pulavs and dum biryanis infused with saffron, cashews, mushrooms, paneer, and garden vegetables.",
+    items: [
+      { name: "Kashmiri Pulav", price: 230, veg: true },
+      { name: "Kaju Pulav", price: 230, veg: true },
+      { name: "Veg Pulav", price: 220, veg: true },
+      { name: "Jaipuri Pulav", price: 230, veg: true },
+      { name: "Mushroom Biryani", price: 240, veg: true },
+      { name: "Paneer Biryani", price: 240, veg: true, badge: "Popular" },
+      { name: "Veg Biryani", price: 240, veg: true, badge: "Classic" },
+    ],
+  },
+  {
+    id: "family-pack",
+    label: "Family Pack Biryanis",
+    kicker: "MADE FOR SHARING",
+    image: "assets/menu-family-pack.jpg",
+    desc: "Generous family-sized biryani handis crafted to bring everyone together around the table.",
+    items: [
+      { name: "Chicken Biryani (Family Pack)", price: 485, veg: false, badge: "Bestseller" },
+      { name: "Chicken Biryani Boneless (Family Pack)", price: 515, veg: false, badge: "Popular" },
+      { name: "Fried Piece Chicken Biryani (Family Pack)", price: 415, veg: false },
+      { name: "Mutton Biryani (Family Pack)", price: 525, veg: false, badge: "Classic" },
+      { name: "Mutton Biryani Boneless (Family Pack)", price: 545, veg: false },
+      { name: "Fish Biryani (Family Pack)", price: 555, veg: false },
+      { name: "Prawns Biryani (Family Pack)", price: 555, veg: false },
+      { name: "Egg Biryani (Family Pack)", price: 445, veg: false },
+      { name: "Veg Biryani (Family Pack)", price: 425, veg: true },
+      { name: "Paneer Biryani (Family Pack)", price: 435, veg: true },
+      { name: "Mushroom Biryani (Family Pack)", price: 435, veg: true },
+    ],
+  },
+  {
+    id: "soups-veg",
+    label: "Soups (Veg)",
+    kicker: "WARM STARTERS",
+    image: "assets/menu-soups.jpg",
+    desc: "Freshly simmered vegetarian soups — velvety classics and spicy Indo-Chinese broths.",
+    items: [
+      { name: "Tomato Soup", price: 125, veg: true, badge: "Classic" },
+      { name: "Sweet Corn Soup", price: 125, veg: true },
+      { name: "Veg Hot & Sour Soup", price: 125, veg: true },
+      { name: "Lung Fung Soup", price: 125, veg: true },
+      { name: "Manchow Soup", price: 125, veg: true, badge: "Popular" },
+      { name: "Lemon Coriander Soup", price: 125, veg: true },
+      { name: "Veg Clear Soup", price: 125, veg: true },
+    ],
+  },
+  {
+    id: "soups-nonveg",
+    label: "Soups (Non-Veg)",
+    kicker: "HEARTY BROTHS",
+    image: "assets/menu-soups-nonveg.jpg",
+    desc: "Rich, piping hot chicken and prawn soups simmered with fresh herbs and cracked pepper.",
+    items: [
+      { name: "Chicken Sweet Corn Soup", price: 145, veg: false },
+      { name: "Chicken Hot & Sour Soup", price: 145, veg: false, badge: "Popular" },
+      { name: "Chicken Manchow Soup", price: 145, veg: false, badge: "Bestseller" },
+      { name: "Tom Yum Soup (Prawn)", price: 145, veg: false },
+      { name: "Chicken Lung Fung Soup", price: 145, veg: false },
+      { name: "Chicken Hot Pot Soup", price: 145, veg: false },
+      { name: "Chicken Special Soup", price: 145, veg: false },
+      { name: "Minestrone Soup", price: 145, veg: false },
+      { name: "Cream of Chicken Soup", price: 145, veg: false },
+      { name: "Chicken Cantonese Soup", price: 145, veg: false },
+      { name: "Chicken Clear Soup", price: 145, veg: false },
+    ],
+  },
+  {
+    id: "starters-veg",
+    label: "Veg Starters",
+    kicker: "CHINESE & CRISPY PLATES",
+    image: "assets/menu-starters-veg.jpg",
+    desc: "Crunchy, saucy, and pepper-tossed vegetarian starters — ideal for family tables.",
+    items: [
+      { name: "Veg-65", price: 220, veg: true },
+      { name: "Baby Corn 65", price: 230, veg: true },
+      { name: "Paneer 65", price: 250, veg: true, badge: "Popular" },
+      { name: "Baby Corn Majestic", price: 240, veg: true },
+      { name: "Papdi Paneer", price: 250, veg: true },
+      { name: "Veg Manchuria", price: 220, veg: true, badge: "Bestseller" },
+      { name: "Gobi Manchuria", price: 230, veg: true },
+      { name: "Baby Corn Manchuria", price: 230, veg: true },
+      { name: "Pepper Paneer", price: 240, veg: true },
+      { name: "Veg Spring Roll", price: 240, veg: true, image: "assets/menu-spring-rolls.jpg" },
+      { name: "Schezwan Veg Dry", price: 230, veg: true },
+      { name: "Veg Gold Coin", price: 240, veg: true },
+      { name: "Crispy Corn", price: 230, veg: true, badge: "Crowd Pleaser" },
+      { name: "Finger Chips", price: 200, veg: true },
+      { name: "Chilly Paneer", price: 240, veg: true, badge: "Popular" },
+      { name: "Chilly Veg", price: 230, veg: true },
+      { name: "Chilly Gobi", price: 230, veg: true },
+      { name: "Chilly Mushroom", price: 240, veg: true },
+      { name: "Chilly Baby Corn", price: 230, veg: true },
+      { name: "Crispy Veg", price: 230, veg: true },
+    ],
+  },
+  {
+    id: "starters-nonveg",
+    label: "Non-Veg Starters",
+    kicker: "SPICY HYDERABADI & CHINESE",
+    image: "assets/menu-starters-nonveg.jpg",
+    desc: "Fiery Chicken 65, glossy Chilli Chicken, Chicken 555, and succulent roasted mutton starters.",
+    items: [
+      { name: "Chilly Chicken", price: 265, veg: false, badge: "Bestseller" },
+      { name: "Chicken 65", price: 265, veg: false, badge: "Signature" },
+      { name: "Chicken Manchurian", price: 265, veg: false },
+      { name: "Chicken 555", price: 275, veg: false, badge: "Popular" },
+      { name: "Chicken 777", price: 275, veg: false },
+      { name: "Crispy Chicken", price: 265, veg: false },
+      { name: "Pepper Chicken", price: 265, veg: false },
+      { name: "Crunchy Crispy Chicken", price: 275, veg: false },
+      { name: "Tai Pai Chicken", price: 275, veg: false },
+      { name: "Chilly Flakes Chicken", price: 275, veg: false },
+      { name: "Chilly Spring Roll", price: 265, veg: false, image: "assets/menu-spring-rolls.jpg" },
+      { name: "Schezwan Chicken (Dry)", price: 265, veg: false },
+      { name: "Sliced Chicken", price: 275, veg: false },
+      { name: "Chilly Chicken (Special)", price: 275, veg: false },
+      { name: "Chilly Mutton", price: 315, veg: false },
+      { name: "Chilly Flakes Mutton", price: 315, veg: false },
+      { name: "Burnt Garlic Mutton", price: 315, veg: false },
+      { name: "Mutton Fry", price: 316, veg: false },
+      { name: "Kadi Roast", price: 275, veg: false },
+      { name: "Mysore Chilly Chicken", price: 275, veg: false },
+      { name: "Kaju Kadi", price: 285, veg: false },
+      { name: "Mutton Roast", price: 315, veg: false },
+      { name: "Chicken Alisha", price: 265, veg: false },
+      { name: "Chicken Surmeli", price: 265, veg: false },
+      { name: "Crunchy Chicken", price: 265, veg: false },
+      { name: "Chicken Mongolia Dry", price: 265, veg: false },
+      { name: "Mutton Kali Mirchi", price: 315, veg: false },
+      { name: "Mutton 65", price: 315, veg: false },
+      { name: "Mutton Bhuna", price: 315, veg: false },
+    ],
+  },
+  {
+    id: "seafood-starters",
+    label: "Seafood Starters",
+    kicker: "COASTAL SPECIALS",
+    image: "assets/menu-seafood.jpg",
+    desc: "Crisp fish fillets and juicy prawns tossed in tangy garlic, pepper, and Hyderabadi spices.",
+    items: [
+      { name: "Apollo Fish", price: 335, veg: false, badge: "Iconic", image: "assets/menu-seafood-curry.jpg" },
+      { name: "Chilly Fish", price: 335, veg: false, image: "assets/menu-seafood-curry.jpg" },
+      { name: "Fish Amritsari", price: 335, veg: false, image: "assets/menu-seafood-curry.jpg" },
+      { name: "Chilly Prawns", price: 335, veg: false, badge: "Popular" },
+      { name: "Pepper Prawns", price: 335, veg: false },
+      { name: "Loose Prawns", price: 335, veg: false, badge: "Bestseller" },
+      { name: "Golden Fried Prawns", price: 335, veg: false },
+      { name: "Prawns Manchurian", price: 335, veg: false },
+      { name: "Prawns Bhuna", price: 335, veg: false },
+      { name: "Prawns Mongolian Dry", price: 335, veg: false },
+      { name: "Prawns Mirchi", price: 335, veg: false },
+      { name: "Fish Fry", price: 335, veg: false, image: "assets/menu-seafood-curry.jpg" },
+    ],
+  },
+  {
+    id: "tandoori-veg",
+    label: "Tandoori (Veg)",
+    kicker: "CLAY-OVEN VEGETARIAN",
+    image: "assets/special-kebabs.jpg",
+    desc: "Smoky paneer, mushroom, and garden-herb kababs charred inside our traditional clay tandoor.",
+    items: [
+      { name: "Veg Seekh Kabab", price: 210, veg: true },
+      { name: "Aloo Achari Tikka", price: 210, veg: true },
+      { name: "Dulma Sesmi Kabab", price: 210, veg: true },
+      { name: "Paneer Rani Tikka", price: 220, veg: true },
+      { name: "Faldari Kabab", price: 210, veg: true },
+      { name: "Mushroom Tikka", price: 220, veg: true },
+      { name: "Kadi Tikka", price: 210, veg: true },
+      { name: "Hara Bara Kabab", price: 210, veg: true, badge: "Popular" },
+      { name: "Paneer Tikka", price: 220, veg: true, badge: "Bestseller" },
+    ],
+  },
+  {
+    id: "tandoori-nonveg",
+    label: "Tandoori (Non-Veg)",
+    kicker: "SMOKY CHARCOAL GRILL",
+    image: "assets/menu-tandoori.jpg",
+    desc: "Overnight-marinated chicken, mutton, and fish kebabs grilled over glowing charcoal with mint chutney.",
+    items: [
+      { name: "Chicken Tikka", price: 260, veg: false, badge: "Popular", image: "assets/special-kebabs.jpg" },
+      { name: "Chicken Gajab Ka Tikka", price: 260, veg: false, image: "assets/special-kebabs.jpg" },
+      { name: "Murgh Malai Kabab", price: 260, veg: false, badge: "Creamy", image: "assets/special-kebabs.jpg" },
+      { name: "Badami Noor Kabab", price: 260, veg: false, image: "assets/special-kebabs.jpg" },
+      { name: "Palaki Kabab", price: 260, veg: false, image: "assets/special-kebabs.jpg" },
+      { name: "Potli Kabab", price: 260, veg: false, image: "assets/special-kebabs.jpg" },
+      { name: "Chakori Kabab", price: 260, veg: false, image: "assets/special-kebabs.jpg" },
+      { name: "Murgh Karela Kabab", price: 260, veg: false, image: "assets/special-kebabs.jpg" },
+      { name: "Reshmi Kabab", price: 260, veg: false, image: "assets/special-kebabs.jpg" },
+      { name: "Murgh Shami Kabab", price: 260, veg: false, image: "assets/special-kebabs.jpg" },
+      { name: "Tangdi Kabab (4pcs)", price: 290, veg: false, badge: "Shareable" },
+      { name: "Tangdi Kabab (2pcs)", price: 200, veg: false },
+      { name: "Mutton Seekh Kabab", price: 310, veg: false, image: "assets/special-kebabs.jpg" },
+      { name: "Mutton Boti Kabab", price: 310, veg: false, image: "assets/special-kebabs.jpg" },
+      { name: "Mutton Barra Kabab", price: 310, veg: false, image: "assets/special-kebabs.jpg" },
+      { name: "Fish Tikka", price: 330, veg: false, image: "assets/menu-seafood-curry.jpg" },
+      { name: "Sarson Ki Fish Tikka", price: 330, veg: false, image: "assets/menu-seafood-curry.jpg" },
+      { name: "Fish Kali Mirchi Tikka", price: 330, veg: false, image: "assets/menu-seafood-curry.jpg" },
+      { name: "Fish Brown Garlic Kabab", price: 330, veg: false, image: "assets/menu-seafood-curry.jpg" },
+      { name: "Tandoori Chicken (Full)", price: 350, veg: false, badge: "Signature" },
+      { name: "Tandoori Chicken (Half)", price: 200, veg: false },
+    ],
+  },
+  {
+    id: "main-veg",
+    label: "Main Course (Veg)",
+    kicker: "RICH CURRIES & DAL",
+    image: "assets/menu-curries-veg.jpg",
+    desc: "Velvety paneer gravies, aromatic palak specialties, seasonal vegetable masalas, and tempered dals.",
+    items: [
+      { name: "Paneer Butter Masala", price: 245, veg: true, badge: "Bestseller" },
+      { name: "Paneer Asiana", price: 245, veg: true },
+      { name: "Paneer Kolhapuri", price: 245, veg: true },
+      { name: "Paneer Punjabi", price: 245, veg: true },
+      { name: "Kadai Paneer", price: 245, veg: true, badge: "Popular" },
+      { name: "Mutter Paneer", price: 245, veg: true },
+      { name: "Paneer Begum Bahar", price: 245, veg: true },
+      { name: "Paneer Pasanda", price: 245, veg: true },
+      { name: "Achari Paneer", price: 245, veg: true },
+      { name: "Veg Dil Ruba", price: 235, veg: true },
+      { name: "Veg Butter Masala", price: 245, veg: true },
+      { name: "Veg Do Pyaza", price: 235, veg: true },
+      { name: "Veg Jai Kheema", price: 235, veg: true },
+      { name: "Aloo Dum Kashmiri", price: 245, veg: true },
+      { name: "Stuffed Tomato", price: 235, veg: true },
+      { name: "Dal Fry", price: 195, veg: true, image: "assets/menu-dal.jpg" },
+      { name: "Dal Tadka", price: 195, veg: true, badge: "Classic", image: "assets/menu-dal.jpg" },
+      { name: "Veg Chatpat", price: 235, veg: true },
+      { name: "Rani Palak", price: 235, veg: true },
+      { name: "Rim Jim Palak", price: 235, veg: true },
+      { name: "Palak Paneer", price: 245, veg: true },
+      { name: "Mushroom Masala", price: 245, veg: true },
+      { name: "Kadai Veg", price: 245, veg: true },
+      { name: "Veg Methi Chaman", price: 245, veg: true },
+      { name: "Malai Kofta", price: 245, veg: true },
+      { name: "Paneer Chatpat", price: 245, veg: true },
+    ],
+  },
+  {
+    id: "main-nonveg",
+    label: "Main Course (Non-Veg)",
+    kicker: "CHICKEN, MUTTON & SEAFOOD CURRIES",
+    image: "assets/menu-curries-nonveg.jpg",
+    desc: "Slow-simmered Nizami, North Indian, Andhra, and coastal curries packed with authentic spice.",
+    items: [
+      { name: "Butter Chicken", price: 260, veg: false, badge: "Bestseller" },
+      { name: "Punjabi Chicken", price: 260, veg: false },
+      { name: "Chicken Kolhapuri", price: 260, veg: false },
+      { name: "Jahangir Chicken", price: 260, veg: false },
+      { name: "Chicken Methi Chaman", price: 260, veg: false },
+      { name: "Kasthuri Chicken", price: 260, veg: false },
+      { name: "Chicken Dilruba", price: 260, veg: false },
+      { name: "Chicken Mirchi Masala", price: 260, veg: false },
+      { name: "Andhra Chicken Curry", price: 260, veg: false, badge: "Spicy" },
+      { name: "Chicken Noorjahan", price: 270, veg: false },
+      { name: "Chicken Do Pyaza", price: 260, veg: false },
+      { name: "Chicken Mughlai", price: 260, veg: false },
+      { name: "Chicken Masala", price: 260, veg: false },
+      { name: "Gongura Chicken", price: 270, veg: false, badge: "Signature" },
+      { name: "Mutton Mughlai", price: 270, veg: false, image: "assets/menu-mutton-curry.jpg" },
+      { name: "Dum Ka Mutton", price: 270, veg: false, badge: "Classic", image: "assets/menu-mutton-curry.jpg" },
+      { name: "Banjara Mutton", price: 270, veg: false, image: "assets/menu-mutton-curry.jpg" },
+      { name: "Matka Mutton", price: 270, veg: false, image: "assets/menu-mutton-curry.jpg" },
+      { name: "Punjabi Mutton", price: 270, veg: false, image: "assets/menu-mutton-curry.jpg" },
+      { name: "Kadai Mutton", price: 270, veg: false, image: "assets/menu-mutton-curry.jpg" },
+      { name: "Mutton Masala", price: 270, veg: false, image: "assets/menu-mutton-curry.jpg" },
+      { name: "Andhra Mutton Curry", price: 270, veg: false, image: "assets/menu-mutton-curry.jpg" },
+      { name: "Dum Ka Chicken", price: 270, veg: false, badge: "Popular" },
+      { name: "Afghani Chicken", price: 270, veg: false },
+      { name: "Chicken Chettinadu", price: 270, veg: false },
+      { name: "Chicken Chatpat", price: 270, veg: false },
+      { name: "Tawa Chicken", price: 270, veg: false },
+      { name: "Fish Curry", price: 320, veg: false, image: "assets/menu-seafood-curry.jpg" },
+      { name: "Butter Fish", price: 320, veg: false, image: "assets/menu-seafood-curry.jpg" },
+      { name: "Fish Chettinadu", price: 320, veg: false, image: "assets/menu-seafood-curry.jpg" },
+      { name: "Prawns Curry", price: 320, veg: false, image: "assets/menu-seafood.jpg" },
+      { name: "Prawns Dilruba", price: 320, veg: false, image: "assets/menu-seafood.jpg" },
+      { name: "Prawns Chatpat", price: 320, veg: false, image: "assets/menu-seafood.jpg" },
+      { name: "Kadai Prawns", price: 320, veg: false, image: "assets/menu-seafood.jpg" },
+      { name: "Dadai Fish", price: 320, veg: false, image: "assets/menu-seafood-curry.jpg" },
+    ],
+  },
+  {
+    id: "breads",
+    label: "Indian Breads & Papad",
+    kicker: "FRESH FROM THE TANDOOR",
+    image: "assets/menu-breads.jpg",
+    desc: "Soft garlic naans, flaky parathas, stuffed kulchas, rumali rotis, and crisp roasted papads.",
+    items: [
+      { name: "Chota Roti", price: 25, veg: true },
+      { name: "Tandoori Roti", price: 30, veg: true },
+      { name: "Butter Roti", price: 35, veg: true },
+      { name: "Butter Naan", price: 40, veg: true, badge: "Popular" },
+      { name: "Plain Naan", price: 35, veg: true },
+      { name: "Garlic Naan", price: 50, veg: true, badge: "Bestseller" },
+      { name: "Pudina Naan", price: 40, veg: true },
+      { name: "Masala Naan", price: 70, veg: true },
+      { name: "Kashmiri Naan", price: 95, veg: true },
+      { name: "Rajasthani Naan", price: 85, veg: true },
+      { name: "Naan Basket", price: 180, veg: true, badge: "Family" },
+      { name: "Masala Kulcha", price: 95, veg: true },
+      { name: "Rumali Roti", price: 35, veg: true },
+      { name: "Stuffed Kulcha", price: 70, veg: true },
+      { name: "Lachha Paratha", price: 65, veg: true },
+      { name: "Paneer, Gobi & Pudina Paratha", price: 85, veg: true },
+      { name: "Mutton Kheema Naan", price: 155, veg: false },
+      { name: "Plain Kulcha", price: 45, veg: true },
+      { name: "Masala Papad", price: 50, veg: true },
+      { name: "Roast Papad", price: 50, veg: true },
+      { name: "Fry Papad", price: 50, veg: true },
+    ],
+  },
+  {
+    id: "chinese",
+    label: "Chinese & Noodles",
+    kicker: "WOK-TOSSED RICE & NOODLES",
+    image: "assets/menu-chinese.jpg",
+    desc: "Smoky fried rice, Schezwan noodles, crispy chopsuey, and savory wet gravies.",
+    items: [
+      { name: "Chinese Chopsuey Veg", price: 255, veg: true, image: "assets/menu-noodles.jpg" },
+      { name: "Veg Fried Rice", price: 215, veg: true },
+      { name: "Veg Schezwan Fried Rice", price: 225, veg: true },
+      { name: "Veg Hong Kong Fried Rice", price: 215, veg: true },
+      { name: "Veg Burnt Garlic Fried Rice", price: 215, veg: true },
+      { name: "Jeera Rice", price: 215, veg: true },
+      { name: "Special Veg Fried Rice", price: 245, veg: true },
+      { name: "Veg Noodles", price: 215, veg: true, image: "assets/menu-noodles.jpg" },
+      { name: "American Chopsuey Veg", price: 245, veg: true, image: "assets/menu-noodles.jpg" },
+      { name: "Chicken Fried Rice", price: 225, veg: false, badge: "Popular" },
+      { name: "Mix Fried Rice", price: 245, veg: false },
+      { name: "Chicken Schezwan Fried Rice", price: 235, veg: false },
+      { name: "Mix Hakka Noodles", price: 245, veg: false, image: "assets/menu-noodles.jpg" },
+      { name: "Crispy Mix Noodles", price: 245, veg: false, image: "assets/menu-noodles.jpg" },
+      { name: "Singapore Noodles (Rice Noodles)", price: 245, veg: false, image: "assets/menu-noodles.jpg" },
+      { name: "American Chopsuey Non-Veg", price: 245, veg: false, image: "assets/menu-noodles.jpg" },
+    ],
+  },
+  {
+    id: "chinese-wet",
+    label: "Chinese Wet Gravies",
+    kicker: "SAUCY PAIRINGS FOR RICE & NOODLES",
+    image: "assets/menu-chinese-gravy.jpg",
+    desc: "Sweet & sour, garlic, ginger, Schezwan, and Manchurian wet gravies for both veg and non-veg lovers.",
+    items: [
+      { name: "Veg Sweet & Sour", price: 220, veg: true },
+      { name: "Veg Chawn Chawn", price: 220, veg: true },
+      { name: "Schezwan Veg", price: 220, veg: true },
+      { name: "Garlic Paneer", price: 220, veg: true },
+      { name: "Veg Manchuria (Wet)", price: 220, veg: true, image: "assets/menu-starters-veg.jpg" },
+      { name: "Baby Corn Mushroom", price: 220, veg: true },
+      { name: "Chilly Mushroom (Wet)", price: 220, veg: true },
+      { name: "Garlic Mushroom", price: 220, veg: true },
+      { name: "Ginger Veg Wet", price: 220, veg: true },
+      { name: "Chilly Baby Corn Wet", price: 220, veg: true },
+      { name: "Chicken Sweet & Sour", price: 240, veg: false },
+      { name: "Chicken Chawn Chawn", price: 240, veg: false },
+      { name: "Garlic Chicken", price: 240, veg: false },
+      { name: "Ginger Chicken", price: 240, veg: false },
+      { name: "Chilly Chicken Wet", price: 240, veg: false, badge: "Popular" },
+      { name: "Chicken Manchuria (Wet)", price: 240, veg: false },
+      { name: "Ginger Mutton", price: 270, veg: false },
+      { name: "Chilly Mutton (Wet)", price: 270, veg: false },
+      { name: "Garlic Mutton", price: 270, veg: false },
+    ],
+  },
+  {
+    id: "raita-dessert",
+    label: "Raita & Desserts",
+    kicker: "COOLING SIDES & SWEET FINISHES",
+    image: "assets/menu-desserts.jpg",
+    desc: "Fresh chilled raitas to balance your biryani and warm traditional Hyderabadi royal desserts.",
+    items: [
+      { name: "Boondi Raita", price: 80, veg: true, image: "assets/menu-raita.jpg" },
+      { name: "Pineapple Raita", price: 90, veg: true, image: "assets/menu-raita.jpg" },
+      { name: "Mix Raita", price: 80, veg: true, image: "assets/menu-raita.jpg" },
+      { name: "Cucumber Raita", price: 80, veg: true, image: "assets/menu-raita.jpg" },
+      { name: "Qurbani Ka Meetha", price: 110, veg: true, badge: "Hyderabadi" },
+      { name: "Gulab Jamoon", price: 90, veg: true, badge: "Classic" },
+      { name: "Kala Jamoon", price: 90, veg: true },
+      { name: "Double Ka Meetha", price: 90, veg: true, badge: "Signature" },
+      { name: "Qurbani With Ice Cream", price: 150, veg: true, badge: "Chef Special" },
+    ],
+  },
+];
 
+let activeCategoryId = "special-biryani";
+let activeDietFilter = "all";
+let searchQuery = "";
 const orderBag = new Map();
 
 function formatInr(amount) {
   return `\u20B9${amount}`;
 }
 
-function renderMenu(category) {
-  const grid = document.getElementById("menuGrid");
-  const items = MENU_DATA[category] || [];
-  grid.innerHTML = items
-    .map(
-      (item, idx) => `
-      <article class="menu-item-card">
-        <div>
-          <div class="menu-item-meta">
-            <span class="veg-dot ${item.veg ? "" : "nonveg-dot"}" title="${item.veg ? "Vegetarian" : "Non-Vegetarian"}"></span>
-            ${item.badge ? `<span class="menu-item-badge">${item.badge}</span>` : ""}
-          </div>
-          <h3>${item.name}</h3>
-          <p>${item.desc}</p>
-        </div>
-        <div class="menu-item-right">
-          <span class="menu-price">${formatInr(item.price)}</span>
-          <button class="add-btn" type="button" data-category="${category}" data-index="${idx}">+ Add</button>
-        </div>
-      </article>
+function escapeHtml(text) {
+  return String(text)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+function findMenuItem(catId, idx) {
+  const cat = MENU_CATEGORIES.find((c) => c.id === catId);
+  if (!cat) return null;
+  const item = cat.items[idx];
+  if (!item) return null;
+  return { ...item, image: item.image || cat.image };
+}
+
+function renderPhotoStripAndTabs() {
+  const strip = document.getElementById("menuPhotoStrip");
+  const tabs = document.getElementById("menuTabs");
+  if (!strip || !tabs) return;
+
+  strip.innerHTML = MENU_CATEGORIES.map(
+    (cat) => `
+      <button type="button" class="menu-strip-card ${cat.id === activeCategoryId ? "active" : ""}" data-cat-id="${cat.id}" aria-label="View ${escapeHtml(cat.label)}">
+        <img src="${cat.image}" alt="${escapeHtml(cat.label)}" loading="lazy" />
+        <span>${escapeHtml(cat.label)}</span>
+      </button>
     `
-    )
-    .join("");
+  ).join("");
+
+  const allTab = `<button class="menu-tab ${activeCategoryId === "all" ? "active" : ""}" data-cat-id="all" role="tab" aria-selected="${activeCategoryId === "all"}" type="button">All Categories</button>`;
+  tabs.innerHTML =
+    allTab +
+    MENU_CATEGORIES.map(
+      (cat) => `
+        <button class="menu-tab ${cat.id === activeCategoryId ? "active" : ""}" data-cat-id="${cat.id}" role="tab" aria-selected="${cat.id === activeCategoryId}" type="button">
+          ${escapeHtml(cat.label)} <small style="opacity:.65">(${cat.items.length})</small>
+        </button>
+      `
+    ).join("");
+}
+
+function renderMenu() {
+  const display = document.getElementById("menuDisplayArea");
+  if (!display) return;
+
+  const q = searchQuery.trim().toLowerCase();
+  const isSearching = q.length > 0;
+  const catsToRender =
+    isSearching || activeCategoryId === "all"
+      ? MENU_CATEGORIES
+      : MENU_CATEGORIES.filter((c) => c.id === activeCategoryId);
+
+  const htmlBlocks = catsToRender
+    .map((cat) => {
+      const filtered = cat.items
+        .map((item, idx) => ({ ...item, _idx: idx }))
+        .filter((item) => {
+          if (activeDietFilter === "veg" && !item.veg) return false;
+          if (activeDietFilter === "nonveg" && item.veg) return false;
+          if (isSearching) {
+            return (
+              item.name.toLowerCase().includes(q) ||
+              cat.label.toLowerCase().includes(q)
+            );
+          }
+          return true;
+        });
+
+      if (filtered.length === 0) return "";
+
+      const itemsHtml = filtered
+        .map((item) => {
+          const thumb = item.image || cat.image;
+          return `
+            <article class="menu-item-card">
+              <div class="menu-item-main">
+                <img src="${thumb}" alt="${escapeHtml(item.name)}" class="menu-item-thumb" loading="lazy" />
+                <div class="menu-item-text">
+                  <div class="menu-item-meta">
+                    <span class="veg-dot ${item.veg ? "" : "nonveg-dot"}" title="${item.veg ? "Vegetarian" : "Non-Vegetarian"}"></span>
+                    ${item.badge ? `<span class="menu-item-badge">${escapeHtml(item.badge)}</span>` : ""}
+                  </div>
+                  <h3>${escapeHtml(item.name)}</h3>
+                </div>
+              </div>
+              <div class="menu-item-right">
+                <span class="menu-price">${formatInr(item.price)}</span>
+                <button class="add-btn" type="button" data-category="${cat.id}" data-index="${item._idx}">+ Add</button>
+              </div>
+            </article>
+          `;
+        })
+        .join("");
+
+      return `
+        <div class="menu-category-block">
+          <div class="menu-category-banner">
+            <div class="menu-banner-media">
+              <img src="${cat.image}" alt="${escapeHtml(cat.label)}" loading="lazy" />
+            </div>
+            <div class="menu-banner-info">
+              <span class="menu-banner-kicker">${escapeHtml(cat.kicker)} &middot; ${filtered.length} ${filtered.length === 1 ? "ITEM" : "ITEMS"}</span>
+              <h3>${escapeHtml(cat.label)}</h3>
+              <p>${escapeHtml(cat.desc)}</p>
+            </div>
+          </div>
+          <div class="menu-grid">
+            ${itemsHtml}
+          </div>
+        </div>
+      `;
+    })
+    .filter(Boolean);
+
+  if (htmlBlocks.length === 0) {
+    display.innerHTML = `<div class="menu-item-empty">No dishes matched your search or filter. Try clearing the search box or switching to <strong>All</strong>.</div>`;
+    return;
+  }
+
+  display.innerHTML = htmlBlocks.join("");
+}
+
+function selectCategory(catId, shouldScroll = false) {
+  activeCategoryId = catId;
+  searchQuery = "";
+  const input = document.getElementById("menuSearchInput");
+  if (input) input.value = "";
+  renderPhotoStripAndTabs();
+  renderMenu();
+  if (shouldScroll) {
+    const area = document.getElementById("menuDisplayArea");
+    if (area) area.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
 }
 
 function updateBagUI() {
@@ -237,7 +591,7 @@ function updateBagUI() {
 
   const listEl = document.getElementById("orderItemsList");
   if (orderBag.size === 0) {
-    listEl.innerHTML = `<p style="color:#5c544b;margin:0.5rem 0;">Your order bag is empty. Add biryani, tea, or starters from the menu above.</p>`;
+    listEl.innerHTML = `<p style="color:#5c544b;margin:0.5rem 0;">Your order bag is empty. Add biryanis, kebabs, curries, or desserts from the menu above.</p>`;
     return;
   }
 
@@ -246,13 +600,13 @@ function updateBagUI() {
       (entry) => `
       <div class="order-item-row">
         <div>
-          <strong>${entry.name}</strong>
+          <strong>${escapeHtml(entry.name)}</strong>
           <div style="font-size:0.82rem;color:#5c544b;">${formatInr(entry.price)} each</div>
         </div>
         <div class="order-qty-controls">
-          <button class="qty-btn" type="button" data-bag-action="dec" data-bag-key="${entry.name}">-</button>
+          <button class="qty-btn" type="button" data-bag-action="dec" data-bag-key="${escapeHtml(entry.name)}">-</button>
           <span>${entry.qty}</span>
-          <button class="qty-btn" type="button" data-bag-action="inc" data-bag-key="${entry.name}">+</button>
+          <button class="qty-btn" type="button" data-bag-action="inc" data-bag-key="${escapeHtml(entry.name)}">+</button>
         </div>
       </div>
     `
@@ -264,7 +618,6 @@ function updateLiveHoursBadge() {
   const badge = document.getElementById("liveStatusBadge");
   if (!badge) return;
 
-  // Compute current time in IST (UTC+5:30)
   const now = new Date();
   const utcMs = now.getTime() + now.getTimezoneOffset() * 60000;
   const istDate = new Date(utcMs + 5.5 * 3600000);
@@ -286,11 +639,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const handleScroll = () => {
     const threshold = Math.max(240, heroSection.offsetHeight * 0.65);
-    if (window.scrollY > threshold) {
-      stickyHeader.classList.add("is-visible");
-    } else {
-      stickyHeader.classList.remove("is-visible");
-    }
+    stickyHeader.classList.toggle("is-visible", window.scrollY > threshold);
   };
   window.addEventListener("scroll", handleScroll, { passive: true });
   handleScroll();
@@ -319,37 +668,52 @@ document.addEventListener("DOMContentLoaded", () => {
     link.addEventListener("click", closeDrawer);
   });
 
-  // Menu category tabs
-  const tabs = document.querySelectorAll(".menu-tab");
-  tabs.forEach((tab) => {
-    tab.addEventListener("click", () => {
-      tabs.forEach((t) => {
-        t.classList.remove("active");
-        t.setAttribute("aria-selected", "false");
-      });
-      tab.classList.add("active");
-      tab.setAttribute("aria-selected", "true");
-      renderMenu(tab.dataset.category);
+  // Initial menu render
+  renderPhotoStripAndTabs();
+  renderMenu();
+
+  // Photo strip & tab clicks
+  document.getElementById("menuPhotoStrip").addEventListener("click", (e) => {
+    const card = e.target.closest(".menu-strip-card");
+    if (!card) return;
+    selectCategory(card.dataset.catId, false);
+  });
+
+  document.getElementById("menuTabs").addEventListener("click", (e) => {
+    const tab = e.target.closest(".menu-tab");
+    if (!tab) return;
+    selectCategory(tab.dataset.catId, false);
+  });
+
+  // Search box
+  document.getElementById("menuSearchInput").addEventListener("input", (e) => {
+    searchQuery = e.target.value;
+    renderMenu();
+  });
+
+  // Veg / Non-Veg filter pills
+  const dietPills = document.querySelectorAll(".diet-pill");
+  dietPills.forEach((pill) => {
+    pill.addEventListener("click", () => {
+      dietPills.forEach((p) => p.classList.remove("active"));
+      pill.classList.add("active");
+      activeDietFilter = pill.dataset.diet;
+      renderMenu();
     });
   });
 
-  // Filter links from Specialty Cards
+  // Specialty card quick filter links
   document.querySelectorAll("[data-filter-target]").forEach((link) => {
     link.addEventListener("click", () => {
-      const cat = link.dataset.filterTarget;
-      const targetTab = document.querySelector(`.menu-tab[data-category="${cat}"]`);
-      if (targetTab) targetTab.click();
+      selectCategory(link.dataset.filterTarget, false);
     });
   });
 
-  // Initial menu render
-  renderMenu("biryani");
-
   // Add to Order Bag
-  document.getElementById("menuGrid").addEventListener("click", (e) => {
+  document.getElementById("menuDisplayArea").addEventListener("click", (e) => {
     const btn = e.target.closest(".add-btn");
     if (!btn) return;
-    const item = MENU_DATA[btn.dataset.category]?.[Number(btn.dataset.index)];
+    const item = findMenuItem(btn.dataset.category, Number(btn.dataset.index));
     if (!item) return;
 
     const existing = orderBag.get(item.name);
@@ -413,11 +777,11 @@ document.addEventListener("DOMContentLoaded", () => {
     const feedback = document.getElementById("orderFeedback");
     feedback.hidden = false;
     if (orderBag.size === 0) {
-      feedback.textContent = "Please add at least one dish from the menu first, or call 096669 71971 directly.";
+      feedback.textContent = "Please add at least one dish from the menu first, or call 9666 970 970 directly.";
       return;
     }
     feedback.textContent =
-      "Your pre-order summary is ready! Please call 096669 71971 to confirm pickup or table prep at Alekhya Towers.";
+      "Your order summary is ready! Please call 9666 970 970 or 9666 971 971 to confirm Free Home Delivery or pickup at Alekhya Towers.";
   });
 
   // Reservation Modal controls
@@ -428,9 +792,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const typePills = document.querySelectorAll(".type-pill");
   const dateInput = document.getElementById("guestDate");
 
-  // Default date to today
-  const today = new Date();
-  dateInput.value = today.toISOString().split("T")[0];
+  dateInput.value = new Date().toISOString().split("T")[0];
 
   const setReserveType = (type) => {
     reserveTypeInput.value = type;

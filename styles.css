@@ -493,6 +493,29 @@ button {
   font-weight: 400;
 }
 
+.hero-quote {
+  margin: 0 auto 1.45rem;
+  max-width: 600px;
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: clamp(1.1rem, 1.9vw, 1.38rem);
+  color: #f6e3ba;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.45);
+}
+
+.inline-quote {
+  margin: 0 0 1.55rem;
+  padding: 0.95rem 1.25rem;
+  border-left: 3px solid var(--gold);
+  background: var(--gold-soft);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1.22rem;
+  line-height: 1.4;
+  color: var(--text-ink);
+}
+
 .hero-quick-actions {
   display: inline-flex;
   align-items: center;
@@ -775,7 +798,7 @@ button {
 }
 
 /* =====================================================
-   SPECIALTIES (BIRYANI & IRANI CHAI)
+   SPECIALTIES (BIRYANI & TANDOORI)
    ===================================================== */
 .specialties-section {
   background: var(--bg-white);
@@ -896,6 +919,329 @@ button {
   justify-content: space-between;
   gap: 1.5rem;
   margin-bottom: 2rem;
+}
+
+.menu-lead-copy {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.menu-photo-strip {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 0.85rem;
+  margin-bottom: 1.75rem;
+}
+
+.menu-strip-card {
+  position: relative;
+  border: 2px solid transparent;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  padding: 0;
+  background: #1a1714;
+  aspect-ratio: 4 / 3;
+  cursor: pointer;
+  transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+}
+
+.menu-strip-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.82;
+  transition: transform 0.35s ease, opacity 0.22s ease;
+}
+
+.menu-strip-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.05) 35%, rgba(16, 13, 10, 0.82) 100%);
+}
+
+.menu-strip-card span {
+  position: absolute;
+  left: 0.65rem;
+  right: 0.65rem;
+  bottom: 0.55rem;
+  z-index: 2;
+  color: #fff;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-align: left;
+  line-height: 1.2;
+}
+
+.menu-strip-card:hover img {
+  transform: scale(1.06);
+  opacity: 0.96;
+}
+
+.menu-strip-card.active {
+  border-color: var(--gold);
+  box-shadow: 0 10px 26px rgba(184, 134, 45, 0.28);
+  transform: translateY(-2px);
+}
+
+.menu-strip-card.active img {
+  opacity: 1;
+}
+
+.menu-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.9rem;
+  margin-bottom: 1.2rem;
+}
+
+.menu-search-wrap {
+  flex: 1 1 280px;
+  max-width: 440px;
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.menu-search-wrap svg {
+  position: absolute;
+  left: 0.95rem;
+  color: var(--text-muted);
+  pointer-events: none;
+}
+
+.menu-search-wrap input {
+  width: 100%;
+  padding: 0.68rem 1rem 0.68rem 2.55rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-white);
+  font: inherit;
+  font-size: 0.88rem;
+  color: var(--text-ink);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.menu-search-wrap input:focus {
+  outline: none;
+  border-color: var(--gold);
+  box-shadow: 0 0 0 3px rgba(184, 134, 45, 0.14);
+}
+
+.menu-diet-filters {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.diet-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: var(--bg-white);
+  border: 1px solid var(--border-subtle);
+  border-radius: 999px;
+  padding: 0.48rem 0.95rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  transition: all 0.2s ease;
+}
+
+.diet-pill.active,
+.diet-pill:hover {
+  border-color: var(--text-ink);
+  background: var(--text-ink);
+  color: #fff;
+}
+
+.inline-dot {
+  width: 10px;
+  height: 10px;
+  background: #fff;
+}
+
+.menu-category-block {
+  margin-bottom: 2.8rem;
+}
+
+.menu-category-block:last-child {
+  margin-bottom: 0;
+}
+
+.menu-category-banner {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  align-items: center;
+  gap: 1.75rem;
+  background: linear-gradient(120deg, #1b1815 0%, #2b241d 100%);
+  color: #fff;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  margin-bottom: 1.35rem;
+  box-shadow: var(--shadow-soft);
+}
+
+.menu-banner-media {
+  height: 185px;
+  overflow: hidden;
+}
+
+.menu-banner-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.menu-banner-info {
+  padding: 1.5rem 2rem 1.5rem 0;
+}
+
+.menu-banner-kicker {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold-bright);
+  margin-bottom: 0.35rem;
+}
+
+.menu-banner-info h3 {
+  margin: 0 0 0.4rem;
+  font-family: var(--serif);
+  font-size: clamp(1.75rem, 2.8vw, 2.35rem);
+  font-weight: 500;
+  line-height: 1.08;
+  color: #fff;
+}
+
+.menu-banner-info p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.menu-item-thumb {
+  width: 72px;
+  height: 72px;
+  border-radius: 10px;
+  object-fit: cover;
+  flex-shrink: 0;
+  border: 1px solid var(--border-subtle);
+}
+
+.menu-item-main {
+  display: flex;
+  align-items: center;
+  gap: 0.95rem;
+  min-width: 0;
+  flex: 1;
+}
+
+.menu-item-text {
+  min-width: 0;
+}
+
+.menu-item-card h3 {
+  font-size: 1.2rem;
+  line-height: 1.22;
+}
+
+.menu-item-empty {
+  background: var(--bg-white);
+  border: 1px dashed var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 2.5rem 1.5rem;
+  text-align: center;
+  color: var(--text-muted);
+}
+
+/* =====================================================
+   CULINARY QUOTES SECTION
+   ===================================================== */
+.quotes-section {
+  background: #141210;
+  color: #fff;
+  border-top: 1px solid rgba(212, 161, 71, 0.22);
+  border-bottom: 1px solid rgba(212, 161, 71, 0.22);
+}
+
+.quotes-heading {
+  color: #fff;
+}
+
+.quotes-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.4rem;
+}
+
+.quote-tile {
+  position: relative;
+  padding: 2rem 2rem 1.75rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(212, 161, 71, 0.22);
+  background: radial-gradient(circle at top left, #24201b 0%, #191613 80%);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.1rem;
+}
+
+.quote-tile-featured {
+  border-color: rgba(212, 161, 71, 0.52);
+  background: radial-gradient(circle at top left, #31261a 0%, #1c1814 82%);
+}
+
+.quote-mark {
+  font-family: var(--serif);
+  font-size: 3.4rem;
+  line-height: 0.55;
+  color: var(--gold-bright);
+  opacity: 0.78;
+}
+
+.quote-text {
+  margin: 0;
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: clamp(1.28rem, 2vw, 1.58rem);
+  line-height: 1.35;
+  color: #f9f3e8;
+}
+
+.quote-tag {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold-bright);
+}
+
+.visit-phone-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.visit-phone-group a {
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--text-ink);
+}
+
+.visit-phone-group a:hover {
+  color: var(--gold);
+}
+
+.partner-pill-zomato {
+  background: #e23744;
 }
 
 .menu-tabs {
@@ -1783,9 +2129,32 @@ button {
   }
 
   .menu-grid,
+  .quotes-grid,
   .reviews-grid,
   .form-row {
     grid-template-columns: 1fr;
+  }
+
+  .menu-category-banner {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .menu-banner-media {
+    height: 190px;
+  }
+
+  .menu-banner-info {
+    padding: 1.25rem 1.35rem;
+  }
+
+  .menu-photo-strip {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .menu-item-thumb {
+    width: 60px;
+    height: 60px;
   }
 
   .menu-header,

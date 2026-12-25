@@ -3,42 +3,43 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Café Bahar — Family Restaurant &amp; Luxury Rooms | Hyderabad</title>
-  <meta name="description" content="Café Bahar Family Restaurant & Luxury Rooms at Alekhya Towers, Sagar Ring Road, Hyderabad. Multi-cuisine restaurant famous for Hyderabadi biryani varieties, traditional Irani tea, all-you-can-eat dining, private dining room, and luxury rooms. Opens 10 AM. ₹200–400 per person." />
+  <title>Café Bahar — Multi-Cuisine Family Restaurant &amp; Luxury Rooms | Hyderabad</title>
+  <meta name="description" content="Café Bahar Multi-Cuisine Family Restaurant & Luxury Rooms at Alekhya Towers, Near Sagar Ring Road, Bairamalguda, Hyderabad 500079. Take Away, Fine Dine & Free Home Delivery. Famous for Gongura & Ulavacharu Biryanis, Tandoori Kebabs, Seafood, Multi-Cuisine Curries & Luxury Rooms. Opens 10 AM." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- Slide-out Navigation Drawer (Triggered from Reference #1 Hamburger Icon) -->
+  <!-- Slide-out Navigation Drawer -->
   <div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div>
   <aside class="nav-drawer" id="navDrawer" aria-label="Main navigation drawer" aria-hidden="true">
     <div class="drawer-header">
       <span class="drawer-brand">Café Bahar</span>
-      <button class="drawer-close" id="drawerClose" aria-label="Close menu">&times;</button>
+      <button class="drawer-close" id="drawerClose" aria-label="Close menu" type="button">&times;</button>
     </div>
     <nav class="drawer-links">
       <a href="#home" class="drawer-link">Home</a>
       <a href="#story" class="drawer-link">Our Heritage</a>
-      <a href="#specialties" class="drawer-link">Biryani &amp; Traditional Tea</a>
-      <a href="#menu" class="drawer-link">Multi-Cuisine Menu</a>
+      <a href="#specialties" class="drawer-link">Biryani &amp; Tandoori</a>
+      <a href="#menu" class="drawer-link">Full Photo Menu</a>
+      <a href="#quotes" class="drawer-link">Culinary Philosophy</a>
       <a href="#experience" class="drawer-link">Dining &amp; Luxury Rooms</a>
       <a href="#visit" class="drawer-link">Visit Us &amp; Directions</a>
     </nav>
     <div class="drawer-actions">
-      <button class="btn-pill btn-pill-dark" data-open-reserve="table">Reserve a Table</button>
-      <button class="btn-pill btn-pill-outline" id="drawerOrderBtn">Order Online</button>
+      <button class="btn-pill btn-pill-dark" data-open-reserve="table" type="button">Reserve a Table</button>
+      <button class="btn-pill btn-pill-outline" id="drawerOrderBtn" type="button">Order Online</button>
     </div>
     <div class="drawer-meta">
-      <p class="drawer-meta-label">Alekhya Towers · Byramalguda Flyover</p>
-      <p>Nagarjuna Sagar Ring Road, Hyderabad 500079</p>
-      <a href="tel:09666971971" class="drawer-phone">096669 71971</a>
-      <p class="drawer-hours">Opens 10:00 AM Daily · ₹200–400 per person</p>
+      <p class="drawer-meta-label">Alekhya Towers · Near Sagar Ring Road</p>
+      <p>Bairamalguda, Hyderabad – 500079</p>
+      <a href="tel:9666970970" class="drawer-phone">9666 970 970</a>
+      <p class="drawer-hours">Take Away &amp; Fine Dine · Free Home Delivery</p>
     </div>
   </aside>
 
-  <!-- Sticky Light Header (Inspired by Reference #5) -->
+  <!-- Sticky Light Header -->
   <header class="sticky-header" id="stickyHeader" aria-label="Primary sticky navigation">
     <div class="sticky-header-inner">
       <nav class="sticky-nav-left" aria-label="Section links">
@@ -52,9 +53,9 @@
       <a href="#home" class="sticky-logo" aria-label="Café Bahar Home">
         <span class="sticky-logo-emblem" aria-hidden="true">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
-            <path d="M12 2L14.5 7H9.5L12 2Z" />
-            <path d="M5 10C5 15 8 19 12 21C16 19 19 15 19 10H5Z" />
-            <path d="M19 11.5C20.66 11.5 22 12.62 22 14C22 15.38 20.66 16.5 19 16.5" />
+            <path d="M12 2L14.2 6.5H9.8L12 2Z" />
+            <path d="M4 13h16M6 13a6 6 0 0 1 12 0M5 16h14a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1Z" />
+            <path d="M9 19h6" />
           </svg>
         </span>
         <span class="sticky-logo-text">
@@ -81,6 +82,29 @@
                 d="M16 5.5c-4.55 0-8.2 3.55-8.2 7.95 0 4.95 5.45 10.6 7.5 12.6a1 1 0 0 0 1.4 0c2.05-2 7.5-7.65 7.5-12.6 0-4.4-3.65-7.95-8.2-7.95Zm.2 12.15c-2.25 0-3.85-1.15-4.1-2.85h2.25c.2.7.85 1.15 1.9 1.15 1.1 0 1.75-.45 1.75-1.15 0-.6-.45-.95-1.65-1.2l-1.15-.25c-1.8-.4-2.85-1.35-2.85-2.85 0-1.75 1.5-2.95 3.7-2.95 2.15 0 3.65 1.15 3.85 2.8h-2.2c-.15-.65-.75-1.1-1.65-1.1-.95 0-1.55.45-1.55 1.05 0 .6.45.95 1.6 1.2l1.15.25c1.95.4 2.95 1.3 2.95 2.85 0 1.85-1.55 3.1-3.95 3.1Z"
                 fill="#ffffff"
               />
+            </svg>
+          </a>
+          <a
+            href="https://www.zomato.com/hyderabad/cafe-bahar-saroor-nagar/order"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="platform-icon-btn platform-zomato"
+            aria-label="Order on Zomato"
+            title="Order on Zomato"
+            data-tooltip="Order on Zomato"
+          >
+            <svg viewBox="0 0 32 32" width="22" height="22" aria-hidden="true">
+              <rect width="32" height="32" rx="8" fill="#E23744" />
+              <text
+                x="16"
+                y="22"
+                text-anchor="middle"
+                fill="#ffffff"
+                font-family="Plus Jakarta Sans, Arial, sans-serif"
+                font-size="18"
+                font-weight="800"
+                font-style="italic"
+              >z</text>
             </svg>
           </a>
           <a
@@ -117,10 +141,10 @@
     </div>
   </header>
 
-  <!-- Hero Section (Faithfully modeled on Reference #1) -->
+  <!-- Hero Section -->
   <section class="hero" id="home">
     <div class="hero-media">
-      <img src="assets/hero-table.jpg" alt="Café Bahar Hyderabadi Biryani and Traditional Tea dining spread" class="hero-img" id="heroImage" />
+      <img src="assets/hero-table.jpg" alt="Café Bahar Hyderabadi Dum Biryani served in hammered copper handi with raita and salan" class="hero-img" id="heroImage" />
       <div class="hero-overlay"></div>
     </div>
 
@@ -154,6 +178,29 @@
           </svg>
         </a>
         <a
+          href="https://www.zomato.com/hyderabad/cafe-bahar-saroor-nagar/order"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="platform-icon-btn platform-zomato"
+          aria-label="Order on Zomato"
+          title="Order on Zomato"
+          data-tooltip="Order on Zomato"
+        >
+          <svg viewBox="0 0 32 32" width="22" height="22" aria-hidden="true">
+            <rect width="32" height="32" rx="8" fill="#E23744" />
+            <text
+              x="16"
+              y="22"
+              text-anchor="middle"
+              fill="#ffffff"
+              font-family="Plus Jakarta Sans, Arial, sans-serif"
+              font-size="18"
+              font-weight="800"
+              font-style="italic"
+            >z</text>
+          </svg>
+        </a>
+        <a
           href="https://magicpin.in/Hyderabad/Bairamalguda/Restaurant/Cafe-Bahar/store/272218?rwg_token=ALcMQYajNfb9MplCnqpfiHAByEoURBgLyzlKRXfIWU8N1s509asrHy7cniPETWIzEjDtTdT0ZBYYcNiLfrcUvUCPePxUqK2BNA%3D%3D&amp;utm_source=reserve_google&amp;tabType=delivery&amp;utm_campaign=starter_integration&amp;utm_medium=delivery"
           target="_blank"
           rel="noopener noreferrer"
@@ -184,18 +231,19 @@
     </div>
 
     <div class="hero-center">
-      <p class="hero-eyebrow">HYDERABAD &middot; SAGAR RING ROAD</p>
+      <p class="hero-eyebrow">HYDERABAD &middot; BAIRAMALGUDA &middot; SAGAR RING ROAD</p>
       <h1 class="hero-title">
         Welcome to<br />
         <span>Café Bahar</span>
       </h1>
       <p class="hero-subtitle">
-        Multi-Cuisine Family Restaurant &amp; Luxury Rooms &middot; Renowned for Biryani &amp; Traditional Tea
+        Multi-Cuisine Family Restaurant &amp; Luxury Rooms &middot; Take Away, Fine Dine &amp; Free Home Delivery
       </p>
+      <p class="hero-quote">“Slow-cooked on dum, sealed with saffron, and shared with the people you love.”</p>
       <div class="hero-quick-actions">
-        <a href="#menu" class="hero-ghost-link">Explore Menu</a>
+        <a href="#menu" class="hero-ghost-link">Explore Full Menu</a>
         <span class="hero-dot" aria-hidden="true"></span>
-        <a href="#visit" class="hero-ghost-link">Alekhya Towers, Byramalguda</a>
+        <a href="#visit" class="hero-ghost-link">Alekhya Towers, Bairamalguda</a>
       </div>
     </div>
 
@@ -211,24 +259,24 @@
   <section class="highlights-bar" aria-label="Restaurant highlights">
     <div class="container highlights-grid">
       <div class="highlight-item">
-        <span class="highlight-kicker">PRICE PER PERSON</span>
-        <strong>&#8377;200 – 400</strong>
-        <small>Generous Hyderabadi portions</small>
+        <span class="highlight-kicker">TAKE AWAY &amp; FINE DINE</span>
+        <strong>Free Home Delivery</strong>
+        <small>Freshly packed from our kitchen</small>
       </div>
       <div class="highlight-item">
-        <span class="highlight-kicker">SERVICE OPTIONS</span>
-        <strong>All You Can Eat</strong>
-        <small>Private dining room &middot; High chairs</small>
+        <span class="highlight-kicker">MENU RANGE</span>
+        <strong>200+ Signature Dishes</strong>
+        <small>Soups, Starters, Curries &amp; Biryanis</small>
       </div>
       <div class="highlight-item">
-        <span class="highlight-kicker">SIGNATURE CRAFT</span>
-        <strong>Biryani &amp; Irani Tea</strong>
-        <small>Multi-cuisine family kitchen</small>
+        <span class="highlight-kicker">HOUSE SPECIALS</span>
+        <strong>Gongura &amp; Ulavacharu</strong>
+        <small>Dum Biryanis &amp; Tandoori Kebabs</small>
       </div>
       <div class="highlight-item">
-        <span class="highlight-kicker">TIMINGS</span>
+        <span class="highlight-kicker">TIMINGS &amp; STAY</span>
         <strong>Opens 10:00 AM</strong>
-        <small>Alekhya Towers, Sagar Ring Road</small>
+        <small>Family Dining &amp; Luxury Rooms</small>
       </div>
     </div>
   </section>
@@ -241,7 +289,7 @@
           <img src="assets/exterior.jpg" alt="Café Bahar Multi-Cuisine Family Restaurant and Luxury Rooms exterior at Alekhya Towers" loading="lazy" />
           <div class="frame-caption">
             <span>Alekhya Towers</span>
-            <small>Nagarjuna Sagar Ring Road, Byramalguda</small>
+            <small>Near Sagar Ring Road, Bairamalguda</small>
           </div>
         </div>
       </div>
@@ -250,24 +298,28 @@
         <p class="eyebrow-gold">A HYDERABADI TRADITION</p>
         <h2 class="section-title">Where Fragrant Biryani Meets Warm Hospitality</h2>
         <p class="lead-text">
-          At the heart of Byramalguda Flyover on Nagarjuna Sagar Ring Road, <strong>Café Bahar Family Restaurant &amp; Luxury Rooms</strong> welcomes families, travelers, and food lovers from 10 AM every day.
+          At Alekhya Towers near Sagar Ring Road in Bairamalguda, <strong>Café Bahar Multi-Cuisine Family Restaurant &amp; Luxury Rooms</strong> welcomes families, travelers, and food lovers every day from 10 AM.
         </p>
         <p class="body-text">
-          Famous across Hyderabad for slow-cooked, spice-layered biryani dishes and freshly brewed traditional tea, our multi-cuisine kitchen pairs timeless Nizami flavours with North Indian, Chinese, and hearty family classics — all thoughtfully priced at &#8377;200–400 per person.
+          Renowned across Hyderabad for aromatic Dum Biryanis, tangy Gongura &amp; rich Ulavacharu specialties, sizzling tandoori kebabs, coastal seafood starters, and comforting North Indian &amp; Indo-Chinese dishes — every meal is crafted fresh for fine dining, takeaway, or free home delivery.
         </p>
+
+        <blockquote class="inline-quote">
+          “A great meal turns an ordinary evening into a memory your whole family talks about all week.”
+        </blockquote>
 
         <div class="service-pills">
           <span class="service-pill">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12h18M5 12a7 7 0 0 0 14 0M8 20h8M12 16v4"/></svg>
-            All You Can Eat
+            Fine Dine &amp; Take Away
+          </span>
+          <span class="service-pill">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 17H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11v14H5Z"/><path d="M15 8h4l3 4v5h-7V8Z"/><circle cx="7.5" cy="17.5" r="2"/><circle cx="17.5" cy="17.5" r="2"/></svg>
+            Free Home Delivery
           </span>
           <span class="service-pill">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16M15 4v16"/></svg>
             Private Dining Room
-          </span>
-          <span class="service-pill">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 20V8a3 3 0 0 1 3-3h4a3 3 0 0 1 3 3v12M5 14h14"/></svg>
-            High Chairs Available
           </span>
           <span class="service-pill">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7v11M21 7v11M3 13h18M6 10h4v3H6z"/></svg>
@@ -283,50 +335,50 @@
     </div>
   </section>
 
-  <!-- Signature Biryani & Traditional Tea Spotlight -->
+  <!-- Signature Biryani & Tandoori Spotlight -->
   <section class="section specialties-section" id="specialties">
     <div class="container">
       <div class="section-head-center">
         <p class="eyebrow-gold">SIGNATURE CRAFT</p>
-        <h2 class="section-title">Our Iconic Biryanis &amp; Traditional Tea</h2>
+        <h2 class="section-title">Our Iconic Biryanis &amp; Charcoal Tandoor</h2>
         <p class="section-desc">
-          Two timeless rituals define Café Bahar: aromatic long-grain basmati biryani steamed over gentle dum heat, and rich, velvety Hyderabadi tea poured fresh through the day.
+          Two celebrated signatures anchor every table at Café Bahar: aromatic saffron basmati biryanis slow-sealed over gentle dum, and smoky tandoori kebabs straight off glowing embers.
         </p>
       </div>
 
       <div class="specialties-grid">
         <article class="specialty-card">
           <div class="specialty-media">
-            <img src="assets/special-biryani.jpg" alt="Café Bahar signature Chicken Biryani served with raita and mirchi ka salan" loading="lazy" />
+            <img src="assets/special-biryani.jpg" alt="Café Bahar signature Hyderabadi Chicken Biryani served with raita and mirchi ka salan" loading="lazy" />
             <span class="specialty-badge">House Favourite</span>
           </div>
           <div class="specialty-body">
             <span class="specialty-tag">DUM &amp; SPECIAL BIRYANIS</span>
-            <h3>Layered Saffron &amp; Spice Biryani</h3>
+            <h3>Gongura, Ulavacharu &amp; Dum Biryanis</h3>
             <p>
-              From classic Hyderabadi Chicken &amp; Mutton Dum Biryani to Special Boneless Chicken 65 Biryani, Zafrani Veg Biryani, and Family Jumbo Packs — served steaming with cooling raita and rich mirchi ka salan.
+              From classic Chicken &amp; Mutton Dum Biryani to tangy Gongura, velvety Ulavacharu, Tangdi Kabab, Drumstick, Fish, Prawns, and generous Family Packs — always served hot with raita and mirchi ka salan.
             </p>
             <div class="specialty-footer">
-              <span>From &#8377;210</span>
-              <a href="#menu" class="text-link" data-filter-target="biryani">View Biryani Varieties &rarr;</a>
+              <span>From &#8377;190</span>
+              <a href="#menu" class="text-link" data-filter-target="special-biryani">View Special Biryanis &rarr;</a>
             </div>
           </div>
         </article>
 
         <article class="specialty-card">
           <div class="specialty-media">
-            <img src="assets/irani-chai.jpg" alt="Traditional Hyderabadi Irani Chai in glass cups with Osmania biscuits" loading="lazy" />
-            <span class="specialty-badge">Brewed All Day</span>
+            <img src="assets/special-kebabs.jpg" alt="Sizzling charcoal-grilled Tandoori Kebabs and Tikka skewers with mint chutney" loading="lazy" />
+            <span class="specialty-badge">Fresh Off The Grill</span>
           </div>
           <div class="specialty-body">
-            <span class="specialty-tag">TRADITIONAL CHAI &amp; TIFFINS</span>
-            <h3>Velvety Irani Chai &amp; Classic Pairings</h3>
+            <span class="specialty-tag">TANDOORI &amp; CHARCOAL KEBABS</span>
+            <h3>Smoky Tikkas, Skewers &amp; Seafood Starters</h3>
             <p>
-              Slow-reduced milk meets robust Assam tea decoction and crushed green cardamom, served piping hot in classic glasses alongside crisp Osmania biscuits, warm bun maska, and fresh morning tiffins from 10 AM.
+              Overnight-marinated Chicken Tikka, Murgh Malai Kabab, Tangdi Kabab, Mutton Seekh &amp; Boti Kababs, Paneer Tikka, Apollo Fish, and Loose Prawns — seared to smoky perfection with fresh mint chutney.
             </p>
             <div class="specialty-footer">
-              <span>Chai from &#8377;30</span>
-              <a href="#menu" class="text-link" data-filter-target="tea">View Tea &amp; Tiffins &rarr;</a>
+              <span>From &#8377;200</span>
+              <a href="#menu" class="text-link" data-filter-target="tandoori-nonveg">View Tandoori Menu &rarr;</a>
             </div>
           </div>
         </article>
@@ -334,13 +386,14 @@
     </div>
   </section>
 
-  <!-- Interactive Multi-Cuisine Menu Section -->
+  <!-- Photo-Rich Full Multi-Cuisine Menu Section -->
   <section class="section menu-section" id="menu">
     <div class="container">
       <div class="menu-header">
         <div>
-          <p class="eyebrow-gold">MULTI-CUISINE KITCHEN &middot; &#8377;200–400 PER PERSON</p>
-          <h2 class="section-title">Curated Menu</h2>
+          <p class="eyebrow-gold">COMPLETE MULTI-CUISINE MENU &middot; UPDATED PRICES</p>
+          <h2 class="section-title">Explore Our Menu</h2>
+          <p class="menu-lead-copy">Every category paired with dish photography, updated restaurant pricing, quick search, and dietary filters.</p>
         </div>
         <div class="menu-order-status">
           <button class="btn-pill btn-pill-soft" id="viewCartBtn" type="button">
@@ -350,28 +403,80 @@
         </div>
       </div>
 
-      <div class="menu-tabs" role="tablist" aria-label="Menu categories">
-        <button class="menu-tab active" data-category="biryani" role="tab" aria-selected="true" type="button">Signature Biryanis</button>
-        <button class="menu-tab" data-category="tea" role="tab" aria-selected="false" type="button">Traditional Tea &amp; Tiffins</button>
-        <button class="menu-tab" data-category="starters" role="tab" aria-selected="false" type="button">Kebabs &amp; Starters</button>
-        <button class="menu-tab" data-category="curries" role="tab" aria-selected="false" type="button">Multi-Cuisine Mains</button>
-        <button class="menu-tab" data-category="feast" role="tab" aria-selected="false" type="button">All You Can Eat &amp; Combos</button>
+      <!-- Visual Category Strip (Quick Photo Navigation) -->
+      <div class="menu-photo-strip" id="menuPhotoStrip" aria-label="Menu categories with photos">
+        <!-- Populated dynamically via script.js -->
       </div>
 
-      <div class="menu-grid" id="menuGrid" aria-live="polite">
-        <!-- Populated cleanly via script.js -->
+      <!-- Search & Diet Controls -->
+      <div class="menu-toolbar">
+        <div class="menu-search-wrap">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8" />
+            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+          </svg>
+          <input type="search" id="menuSearchInput" placeholder="Search biryani, paneer, tikka, prawns, naan, soup..." aria-label="Search menu dishes" />
+        </div>
+        <div class="menu-diet-filters" role="group" aria-label="Dietary filter">
+          <button class="diet-pill active" data-diet="all" type="button">All</button>
+          <button class="diet-pill" data-diet="veg" type="button"><span class="veg-dot inline-dot"></span> Veg</button>
+          <button class="diet-pill" data-diet="nonveg" type="button"><span class="veg-dot nonveg-dot inline-dot"></span> Non-Veg</button>
+        </div>
+      </div>
+
+      <!-- Category Tabs -->
+      <div class="menu-tabs" id="menuTabs" role="tablist" aria-label="Menu categories">
+        <!-- Populated dynamically via script.js -->
+      </div>
+
+      <!-- Selected Category Banner with Photo + Grid of Items -->
+      <div id="menuDisplayArea" aria-live="polite">
+        <!-- Populated dynamically via script.js -->
       </div>
     </div>
   </section>
 
-  <!-- Dining Experience & Private Dining + Luxury Rooms (Split Showcase) -->
+  <!-- Attracting Culinary Quotes Band -->
+  <section class="section quotes-section" id="quotes">
+    <div class="container">
+      <div class="section-head-center">
+        <p class="eyebrow-gold">WORDS FROM OUR KITCHEN</p>
+        <h2 class="section-title quotes-heading">The Spirit of Good Food &amp; Togetherness</h2>
+      </div>
+
+      <div class="quotes-grid">
+        <article class="quote-tile">
+          <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+          <p class="quote-text">One cannot think well, love well, or sleep well, if one has not dined on a truly royal Hyderabadi biryani.</p>
+          <span class="quote-tag">Royal Dum Tradition</span>
+        </article>
+        <article class="quote-tile quote-tile-featured">
+          <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+          <p class="quote-text">Happiness is homemade — or freshly sealed in a steaming copper handi at Café Bahar, shared around a full family table.</p>
+          <span class="quote-tag">Family Hospitality</span>
+        </article>
+        <article class="quote-tile">
+          <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+          <p class="quote-text">Every spice has a voice, every flame brings warmth, and every visit should feel like coming home to great flavour.</p>
+          <span class="quote-tag">Multi-Cuisine Craft</span>
+        </article>
+        <article class="quote-tile">
+          <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+          <p class="quote-text">From fiery tandoori nights to sweet Double Ka Meetha endings — life is too short for ordinary meals.</p>
+          <span class="quote-tag">Nizami Indulgence</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dining Experience & Private Dining + Luxury Rooms -->
   <section class="section experience-section" id="experience">
     <div class="container">
       <div class="section-head-center">
         <p class="eyebrow-gold">DINE &amp; STAY IN COMFORT</p>
         <h2 class="section-title">Family Dining, Private Gatherings &amp; Luxury Rooms</h2>
         <p class="section-desc">
-          Whether you are stopping in for an unhurried family lunch, hosting an intimate celebration, or booking an overnight stay on Sagar Ring Road, every space is designed for warmth.
+          Whether you are stopping in for an unhurried family lunch, hosting an intimate celebration, or booking an overnight stay near Sagar Ring Road, every space is designed for warmth.
         </p>
       </div>
 
@@ -381,15 +486,15 @@
             <img src="assets/dining-hall.jpg" alt="Café Bahar spacious family dining hall with ambient lighting" loading="lazy" />
           </div>
           <div class="exp-content">
-            <span class="exp-kicker">ALL YOU CAN EAT &middot; HIGH CHAIRS &middot; PRIVATE DINING</span>
+            <span class="exp-kicker">FINE DINE &middot; HIGH CHAIRS &middot; PRIVATE DINING</span>
             <h3>Spacious Family Dining Hall</h3>
             <p>
-              Our bright, air-conditioned dining hall seats families comfortably for weekday lunches, weekend All-You-Can-Eat spreads, and group feasts. Baby high chairs are readily available, and our Private Dining Room can be reserved for birthdays, anniversaries, and corporate dinners.
+              Our bright, air-conditioned dining hall seats families comfortably for weekday lunches, weekend celebrations, and grand feasts. Baby high chairs are available, and our Private Dining Room can be reserved for birthdays, anniversaries, and corporate dinners.
             </p>
             <ul class="exp-list">
               <li>Dedicated Private Dining Room for family celebrations</li>
-              <li>All-You-Can-Eat buffet &amp; table feast options</li>
-              <li>Complimentary high chairs &amp; attentive family service</li>
+              <li>Full multi-cuisine menu &amp; generous Family Pack biryanis</li>
+              <li>Take Away counter &amp; Free Home Delivery available</li>
             </ul>
             <button class="btn-pill btn-pill-dark" data-open-reserve="private" type="button">Reserve Dining Space</button>
           </div>
@@ -400,15 +505,15 @@
             <img src="assets/luxury-room.jpg" alt="Café Bahar Luxury Rooms comfortable boutique accommodation" loading="lazy" />
           </div>
           <div class="exp-content">
-            <span class="exp-kicker">ALEKHYA TOWERS &middot; BYRAMALGUDA FLYOVER</span>
+            <span class="exp-kicker">ALEKHYA TOWERS &middot; BAIRAMALGUDA</span>
             <h3>Luxury Rooms Upstairs</h3>
             <p>
-              Travelers, wedding guests, and visiting families enjoy calm, well-appointed Luxury Rooms directly above Café Bahar — with effortless access to fresh morning tea, room-service biryani, and Nagarjuna Sagar Ring Road connectivity.
+              Travelers, wedding guests, and visiting families enjoy calm, well-appointed Luxury Rooms directly above Café Bahar — with effortless access to hot room-service biryani, fresh multi-cuisine dining, and Sagar Ring Road connectivity.
             </p>
             <ul class="exp-list">
               <li>Clean, air-conditioned Deluxe &amp; Family Luxury Suites</li>
               <li>24/7 front desk support &amp; direct restaurant dining access</li>
-              <li>Convenient landmark location near Byramalguda Flyover</li>
+              <li>Convenient landmark location near Bairamalguda Flyover</li>
             </ul>
             <button class="btn-pill btn-pill-outline" data-open-reserve="room" type="button">Enquire About Luxury Rooms</button>
           </div>
@@ -427,14 +532,14 @@
         </div>
         <div class="price-callout">
           <span class="price-range">&#8377;200 – 400</span>
-          <small>Typical spend per person &middot; Reported by 23 guests</small>
+          <small>Typical spend per person &middot; Free Home Delivery</small>
         </div>
       </div>
 
       <div class="reviews-grid">
         <blockquote class="review-card">
           <div class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-          <p>“Authentic Hyderabadi biryani flavour with generous portions at a very reasonable price. We always finish our meal with their traditional Irani tea.”</p>
+          <p>“Their Gongura Chicken Biryani and Ulavacharu Mutton Biryani are unforgettable! Generous portions, rich aroma, and warm family service every time.”</p>
           <footer>
             <strong>Raghavendra Rao</strong>
             <span>Family Dinner &middot; Sagar Ring Road</span>
@@ -443,10 +548,10 @@
 
         <blockquote class="review-card">
           <div class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-          <p>“Booked the private dining area for a family get-together. Having high chairs for our toddler and great multi-cuisine starters made it effortless.”</p>
+          <p>“Booked the private dining room for a birthday dinner. The Apollo Fish, Chicken 65, garlic naan, and Double Ka Meetha were absolute crowd-pleasers.”</p>
           <footer>
             <strong>Farha Sultana</strong>
-            <span>Private Dining &amp; All You Can Eat</span>
+            <span>Private Dining &amp; Family Feast</span>
           </footer>
         </blockquote>
 
@@ -462,7 +567,7 @@
     </div>
   </section>
 
-  <!-- Visit Us Section (Faithfully modeled on Reference #5) -->
+  <!-- Visit Us Section -->
   <section class="visit-section" id="visit">
     <div class="visit-container">
       <div class="visit-left">
@@ -479,7 +584,7 @@
             </span>
             <div>
               <h3>Address</h3>
-              <p>Alekhya Towers, Nagarjuna Sagar Ring Road, Byramalguda Flyover, Hyderabad, Telangana 500079</p>
+              <p>Alekhya Towers, Near Sagar Ring Road, Bairamalguda, Hyderabad, Telangana 500079</p>
             </div>
           </div>
 
@@ -493,7 +598,7 @@
             <div>
               <h3>Operating Hours</h3>
               <p>Monday – Sunday: Opens 10:00 AM</p>
-              <small>All-You-Can-Eat &middot; Private Dining Room &middot; High Chairs &middot; Luxury Rooms</small>
+              <small>Take Away &amp; Fine Dine &middot; Free Home Delivery &middot; Luxury Rooms</small>
             </div>
           </div>
 
@@ -504,9 +609,15 @@
               </svg>
             </span>
             <div>
-              <h3>Telephone &amp; Reservations</h3>
-              <p class="visit-phone"><a href="tel:09666971971">096669 71971</a></p>
-              <small>Direct table reservations, private dining &amp; luxury room enquiries</small>
+              <h3>Telephone &amp; Free Home Delivery</h3>
+              <p class="visit-phone-group">
+                <a href="tel:9666970970">9666 970 970</a>
+                <span>&middot;</span>
+                <a href="tel:9666971971">9666 971 971</a>
+                <span>&middot;</span>
+                <a href="tel:9542002884">9542 002 884</a>
+              </p>
+              <small>Direct table reservations, home delivery, private dining &amp; luxury room enquiries</small>
             </div>
           </div>
         </div>
@@ -523,7 +634,7 @@
             </svg>
             GET DIRECTIONS
           </a>
-          <a href="tel:09666971971" class="visit-btn visit-btn-outline">
+          <a href="tel:9666970970" class="visit-btn visit-btn-outline">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
               <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z" />
             </svg>
@@ -551,7 +662,7 @@
           </div>
 
           <h3 class="dark-card-title">Café Bahar</h3>
-          <p class="dark-card-sub">Alekhya Towers &middot; Byramalguda Flyover, Sagar Ring Road</p>
+          <p class="dark-card-sub">Alekhya Towers &middot; Near Sagar Ring Road, Bairamalguda</p>
 
           <div class="dark-card-meta">
             <span class="meta-star">&#9733; Multi-Cuisine &amp; Rooms</span>
@@ -562,7 +673,7 @@
           </div>
 
           <p class="dark-card-services">
-            All You Can Eat &middot; Private Dining Room &middot; High Chairs
+            Take Away &amp; Fine Dine &middot; Free Home Delivery &middot; Luxury Rooms
           </p>
 
           <a
@@ -588,27 +699,28 @@
     <div class="container footer-grid">
       <div class="footer-brand">
         <span class="footer-script">Café Bahar</span>
-        <p>Multi-cuisine family restaurant &amp; luxury rooms at Alekhya Towers, Nagarjuna Sagar Ring Road, Byramalguda Flyover, Hyderabad 500079.</p>
+        <p>Multi-cuisine family restaurant &amp; luxury rooms at Alekhya Towers, Near Sagar Ring Road, Bairamalguda, Hyderabad – 500079.</p>
       </div>
       <div class="footer-col">
         <h4>Explore</h4>
         <a href="#home">Home</a>
-        <a href="#specialties">Biryani &amp; Traditional Tea</a>
-        <a href="#menu">Multi-Cuisine Menu</a>
+        <a href="#specialties">Biryani &amp; Tandoori</a>
+        <a href="#menu">Full Photo Menu</a>
         <a href="#experience">Private Dining &amp; Rooms</a>
       </div>
       <div class="footer-col">
-        <h4>Services</h4>
-        <span>All You Can Eat</span>
-        <span>Private Dining Room</span>
-        <span>Family High Chairs</span>
-        <span>Luxury Rooms</span>
+        <h4>Order Online</h4>
+        <a href="https://www.swiggy.com/city/hyderabad/cafe-bahar-since-1982-santoshnagar-and-saidabad-rest1287608?utm_source=GooglePlaceOrder&amp;utm_campaign=GoogleMap&amp;is_retargeting=true&amp;media_source=GooglePlaceOrder" target="_blank" rel="noopener noreferrer">Swiggy</a>
+        <a href="https://www.zomato.com/hyderabad/cafe-bahar-saroor-nagar/order" target="_blank" rel="noopener noreferrer">Zomato</a>
+        <a href="https://magicpin.in/Hyderabad/Bairamalguda/Restaurant/Cafe-Bahar/store/272218?rwg_token=ALcMQYajNfb9MplCnqpfiHAByEoURBgLyzlKRXfIWU8N1s509asrHy7cniPETWIzEjDtTdT0ZBYYcNiLfrcUvUCPePxUqK2BNA%3D%3D&amp;utm_source=reserve_google&amp;tabType=delivery&amp;utm_campaign=starter_integration&amp;utm_medium=delivery" target="_blank" rel="noopener noreferrer">Magicpin</a>
+        <span>Free Home Delivery</span>
       </div>
       <div class="footer-col">
         <h4>Contact</h4>
-        <a href="tel:09666971971">096669 71971</a>
+        <a href="tel:9666970970">9666 970 970</a>
+        <a href="tel:9666971971">9666 971 971</a>
+        <a href="tel:9542002884">9542 002 884</a>
         <span>Opens 10:00 AM Daily</span>
-        <span>&#8377;200–400 per person</span>
       </div>
     </div>
     <div class="container footer-bottom">
@@ -623,7 +735,7 @@
       <button class="modal-close" id="reserveModalClose" aria-label="Close reservation dialog" type="button">&times;</button>
       <p class="eyebrow-gold">CAFÉ BAHAR &middot; HYDERABAD</p>
       <h2 id="reserveModalTitle">Reserve a Table or Room</h2>
-      <p class="modal-subtitle">Alekhya Towers, Sagar Ring Road &middot; Opens 10:00 AM &middot; 096669 71971</p>
+      <p class="modal-subtitle">Alekhya Towers, Sagar Ring Road &middot; Opens 10:00 AM &middot; 9666 970 970</p>
 
       <form id="reserveForm" class="reserve-form">
         <div class="form-type-pills" role="group" aria-label="Reservation type">
@@ -652,10 +764,10 @@
           <label>
             <span>Preferred Time (From 10 AM)</span>
             <select id="guestTime">
-              <option value="10:30 AM">10:30 AM (Morning Tea &amp; Tiffins)</option>
+              <option value="11:30 AM">11:30 AM (Early Lunch)</option>
               <option value="12:30 PM" selected>12:30 PM (Lunch)</option>
               <option value="02:00 PM">02:00 PM (Afternoon Lunch)</option>
-              <option value="05:30 PM">05:30 PM (Evening Irani Chai)</option>
+              <option value="06:00 PM">06:00 PM (Evening Starters)</option>
               <option value="07:30 PM">07:30 PM (Family Dinner)</option>
               <option value="09:00 PM">09:00 PM (Late Dinner)</option>
             </select>
@@ -682,12 +794,12 @@
 
         <label>
           <span>Special Requests</span>
-          <textarea id="guestNotes" rows="2" placeholder="All-you-can-eat preference, biryani spice level, or room check-in notes..."></textarea>
+          <textarea id="guestNotes" rows="2" placeholder="Biryani spice level, tandoori platter preference, or room check-in notes..."></textarea>
         </label>
 
         <div class="modal-actions">
           <button type="submit" class="btn-pill btn-pill-dark">Confirm Request</button>
-          <a href="tel:09666971971" class="btn-pill btn-pill-outline">Call 096669 71971</a>
+          <a href="tel:9666970970" class="btn-pill btn-pill-outline">Call 9666 970 970</a>
         </div>
       </form>
 
@@ -695,24 +807,24 @@
         <div class="confirm-check">&#10003;</div>
         <h3>Request Received</h3>
         <p id="confirmSummary"></p>
-        <p class="confirm-note">For immediate confirmation, please call <a href="tel:09666971971">096669 71971</a>.</p>
+        <p class="confirm-note">For immediate confirmation, please call <a href="tel:9666970970">9666 970 970</a> or <a href="tel:9666971971">9666 971 971</a>.</p>
         <button class="btn-pill btn-pill-dark" id="confirmDoneBtn" type="button">Done</button>
       </div>
     </div>
   </div>
 
-  <!-- Order Online Bag Drawer -->
+  <!-- Order Online Bag Modal -->
   <div class="modal-backdrop" id="orderModalBackdrop" aria-hidden="true">
     <div class="modal-card order-card" role="dialog" aria-modal="true" aria-labelledby="orderModalTitle">
       <button class="modal-close" id="orderModalClose" aria-label="Close order bag" type="button">&times;</button>
-      <p class="eyebrow-gold">DIRECT TAKEAWAY &amp; PRE-ORDER</p>
+      <p class="eyebrow-gold">DIRECT TAKEAWAY &amp; FREE HOME DELIVERY</p>
       <h2 id="orderModalTitle">Your Order Bag</h2>
       <div id="orderItemsList" class="order-items-list"></div>
       <div class="order-total-row">
         <span>Estimated Total</span>
         <strong id="orderTotalAmount">&#8377;0</strong>
       </div>
-      <p class="order-note">Call <a href="tel:09666971971">096669 71971</a> or submit below to send your takeaway / table pre-order request to Café Bahar.</p>
+      <p class="order-note">Call <a href="tel:9666970970">9666 970 970</a> / <a href="tel:9666971971">9666 971 971</a> for Free Home Delivery or takeaway pickup at Alekhya Towers.</p>
       <div class="order-partner-links">
         <span>Or order delivery directly on:</span>
         <div class="order-partner-btns">
@@ -723,6 +835,14 @@
             class="partner-pill-link partner-pill-swiggy"
           >
             Swiggy
+          </a>
+          <a
+            href="https://www.zomato.com/hyderabad/cafe-bahar-saroor-nagar/order"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="partner-pill-link partner-pill-zomato"
+          >
+            Zomato
           </a>
           <a
             href="https://magicpin.in/Hyderabad/Bairamalguda/Restaurant/Cafe-Bahar/store/272218?rwg_token=ALcMQYajNfb9MplCnqpfiHAByEoURBgLyzlKRXfIWU8N1s509asrHy7cniPETWIzEjDtTdT0ZBYYcNiLfrcUvUCPePxUqK2BNA%3D%3D&amp;utm_source=reserve_google&amp;tabType=delivery&amp;utm_campaign=starter_integration&amp;utm_medium=delivery"
